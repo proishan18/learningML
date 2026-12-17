@@ -1,5 +1,5 @@
 import numpy as np
-from src_numpy.Regression import linearRegression
+from Regression_from_scratch.Regression import linearRegression
 # random data generation via fixed seed
 rng = np.random.default_rng(seed=50)
 
