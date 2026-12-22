@@ -1,4 +1,4 @@
-# in this example we will try to predict weights via stochastic linear regression as well as normal equation
+# in this example we will try to predict weights via batch gradient descent as well as normal equation
 import numpy as np
 
 

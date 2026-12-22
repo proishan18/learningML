@@ -25,8 +25,6 @@ X_train_s = (X_train - mean) / std
 X_test_s = (X_test - mean) / std
 
 # stochastic gradient descent
-
-
 def sgd(X, y, lr, epochs):
     nRows, nCols = X.shape
     weights = np.zeros(nCols, dtype=float)
